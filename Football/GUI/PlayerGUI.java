@@ -44,7 +44,7 @@ public class PlayerGUI extends JFrame implements ActionListener {
         title.setBounds(130, 35, 500, 50);
         add(title);
 
-        ImageIcon logoIcon = new ImageIcon("Logo/logo.png"); // লোগোর নাম সঠিক দিবেন
+        ImageIcon logoIcon = new ImageIcon("Logo/logo.png"); 
         Image img = logoIcon.getImage().getScaledInstance(80, 80, Image.SCALE_SMOOTH);
         JLabel logoLabel = new JLabel(new ImageIcon(img));
         logoLabel.setBounds(25, 15, 100, 100);
